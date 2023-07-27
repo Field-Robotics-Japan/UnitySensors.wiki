@@ -12,15 +12,7 @@ Assets
  │  │  │  └─Velodyne
  │  │  ├─Models
  │  │  ├─Prefabs
- │  │  │  ├─Camera
- │  │  │  │  ├─DepthCamera
- │  │  │  │  ├─RGBCamera
- │  │  │  │  └─RGBDCamera
- │  │  │  ├─GPS
- │  │  │  ├─IMU
- │  │  │  ├─LiDAR
- │  │  │  │  ├─Livox
- │  │  │  │  └─Velodyne
+ │  │  │  ├─Each Sensor Prefabs
  │  │  │  └─Sample
  │  │  ├─RawData
  │  │  │  └─LivoxScanPattern
@@ -31,17 +23,7 @@ Assets
  │  │  ├─Scripts
  │  │  │  ├─Attributes
  │  │  │  ├─Sensors
- │  │  │  │  ├─Camera
- │  │  │  │  │  ├─DepthCamera
- │  │  │  │  │  ├─RGBCamera
- │  │  │  │  │  └─RGBDCamera
- │  │  │  │  ├─GPS
- │  │  │  │  ├─GroundTruth
- │  │  │  │  ├─IMU
- │  │  │  │  ├─LiDAR
- │  │  │  │  │  ├─Livox
- │  │  │  │  │  └─Velodyne
- │  │  │  │  └─TF
+ │  │  │  │  └─Each Sensor Scripts
  │  │  │  ├─Utils
  │  │  │  │  ├─AttachableScriptableObject
  │  │  │  │  ├─DepthCamera
@@ -51,41 +33,17 @@ Assets
  │  │  │  │      ├─CSVLiDARScanPattern
  │  │  │  │      └─RotatingLiDARScanPattern
  │  │  │  └─Visualizers
- │  │  │      ├─Camera
- │  │  │      │  ├─DepthCamera
- │  │  │      │  ├─RGBCamera
- │  │  │      │  └─RGBDCamera
- │  │  │      ├─GPS
- │  │  │      ├─IMU
- │  │  │      └─LiDAR
- │  │  │          ├─Livox
- │  │  │          ├─PointsMesh
- │  │  │          ├─ScanPattern
- │  │  │          └─Velodyne
+ │  │  │      └─Each Sensor Visualizer Scripts
  │  │  └─Shaders
  │  ├─Samples
- │  │  ├─Camera
- │  │  │  ├─DepthCamera
- │  │  │  ├─RGBCamera
- │  │  │  └─RGBDCamera
- │  │  ├─GPS
- │  │  ├─IMU
- │  │  ├─LiDAR
- │  │  │  ├─Livox
- │  │  │  └─Velodyne
- │  │  └─TF
+ │  │  └─Each Sensor Folders
  │  └─Tests
  └─UnitySensorsROS
      ├─Documentation
      ├─Editor
      ├─Runtime
      │  ├─Prefabs
-     │  │  ├─Camera
-     │  │  │  └─RGBCamera
-     │  │  ├─IMU
-     │  │  └─LiDAR
-     │  │      ├─Livox
-     │  │      └─Velodyne
+     │  │  └─Each Sensor Prefabs
      │  ├─ScriptableObjects
      │  │  └─NMEAFormats
      │  └─Scripts
@@ -95,40 +53,12 @@ Assets
      │      │  └─Velodyne
      │      │      └─msg
      │      ├─Publishers
-     │      │  ├─Camera
-     │      │  │  ├─DepthCamera
-     │      │  │  ├─RGBCamera
-     │      │  │  └─RGBDCamera
-     │      │  ├─GPS
-     │      │  ├─GroundTruth
-     │      │  ├─IMU
-     │      │  ├─LiDAR
-     │      │  │  ├─Livox
-     │      │  │  └─Velodyne
-     │      │  └─TF
+     │      │  └─Each Sensor Publisher Scripts
      │      ├─Serializers
-     │      │  ├─Camera
-     │      │  ├─GPS
-     │      │  │  └─NMEA
-     │      │  │      └─Formats
-     │      │  ├─GroundTruth
-     │      │  ├─IMU
-     │      │  ├─LiDAR
-     │      │  │  ├─Livox
-     │      │  │  ├─PointCloud2
-     │      │  │  └─Velodyne
-     │      │  └─TF
+     │      │  └─Each Sensor Serializer Scripts
      │      └─Utils
      │          └─Clock
      ├─Samples
-     │  ├─Camera
-     │  │  ├─DepthCamera
-     │  │  ├─RGBCamera
-     │  │  └─RGBDCamera
-     │  ├─GPS
-     │  ├─IMU
-     │  └─LiDAR
-     │      ├─Livox
-     │      └─Velodyne
+     │  └─Each Sensor Sample Scenes
      └─Tests
 </pre>
