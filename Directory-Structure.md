@@ -1,5 +1,6 @@
 <pre>
 Assets
+ │
  ├─UnitySensors
  │  ├─Documentation
  │  ├─Editor
@@ -38,6 +39,7 @@ Assets
  │  ├─Samples
  │  │  └─Each Sensor Folders
  │  └─Tests
+ │
  └─UnitySensorsROS
      ├─Documentation
      ├─Editor
